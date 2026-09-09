@@ -1,0 +1,57 @@
+ŞantiyeSaha AI — Kapsamlı Saha Operasyonları, Şantiye Mevzuatı ve İnşaat Muhasebesi Bilgi Bankası
+
+
+HAKEDİŞ HESAPLAMA VE KESİNTİ MÜNDERECATI:
+İnşaat projelerinde hakediş (progress payment), yüklenicinin tamamladığı imalatların birim fiyatlar veya sözleşmedeki yüzdelik tamamlama oranları ile çarpımı sonucu hesaplanır. Ataşman ve metraj cetvelleri hakedişin yasal dayanağıdır. Bir hakediş ödemesinden yapılan standart kesintiler:
+1. Gelir/Kurumlar Vergisi Stopajı (%5 oranında mevzuat kesintisi).
+2. Teminat Kesintisi (Sözleşmeye göre %3 ila %5 arası nakit teminat mukabili).
+3. Avans Mahsubu (Yükleniciye verilen ön avansın hakediş oranında geri kesilmesi).
+4. Gecikme Cezaları veya İdari Kesintiler (Varsa ihlallerden kaynaklı).
+
+
+FİYAT FARKI HESABI VE MİYAR HESAPLAMALARI:
+Kamu ve özel inşaat sözleşmelerinde malzeme, işçilik ve akaryakıt fiyatlarındaki artışları karşılamak amacıyla fiyat farkı hesabı yapılır. Fiyat farkı, TÜİK tarafından yayınlanan Yurt İçi Üretici Fiyat Endeksi (Y-ÜFE) ve ilgili inşaat girdi endeksleri (b1, b2, b3 katsayıları) kullanılarak hesaplanır. İmalatın yapıldığı ayın endeksi ile ihale tarihinin endeksi arasındaki değişim, hakediş tutarına katsayı olarak yansıtılır.
+
+
+TEKDÜZEN HESAP PLANI VE YILLARA YAYGIN İNŞAAT MUHASEBESİ:
+Bir takvim yılını aşan (yıllara yaygın) inşaat ve onarım işlerinde maliyet ve gelirlerin takibi özel hesap gruplarında yürütülür:
+- 170-179 Yıllara Yaygın İnşaat ve Onarım Maliyetleri: Proje bazında açılan alt hesaplarla malzeme, işçilik, taşeron ve şantiye genel giderlerinin toplandığı borçlu çalışan hesaptır.
+- 350-359 Yıllara Yaygın İnşaat ve Onarım Hakediş Bedelleri: İdare veya işverenden tahsil edilen veya tahakkuk eden hakediş gelirlerinin toplandığı alacaklı çalışan hesaptır.
+- İşin Geçici Kabulü yapıldığında veya proje fiilen tamamlandığında 170 hesaptaki birikmiş maliyetler 620 Satış Maliyeti hesabına, 350 hesaptaki birikmiş hakedişler ise 600 Yurt İçi Satışlar hesabına aktarılarak kâr/zarar dönem kârına yansıtılır.
+
+
+İNŞAAT KATMA DEĞER VERGİSİ (KDV) VE TEVKİFAT UYGULAMASI:
+Kamu kurumlarına veya belirlenmiş alıcılara yapılan yapım işleri ile bu işlerle birlikte ifa edilen mimarlık, mühendislik ve etüt-proje hizmetlerinde KDV tevkifatı uygulanır. Yapım işlerinde güncel KDV tevkifat oranı 4/10'dur. Yani hesaplanan %20 KDV'nin 4 hissesi alıcı (idare) tarafından kesilip vergi dairesine (2 No'lu KDV Beyannamesi ile) ödenir, kalan 6 hisse yükleniciye ödenir.
+
+
+İNŞAAT SÖZLEŞMELERİ VE DAMGA VERGİSİ:
+İşveren ile müteahhit veya müteahhit ile taşeron arasında imzalanan inşaat sözleşmeleri Damga Vergisi Kanununa tabidir. Belli bir parayı ihtiva eden mukavelenamelerde güncel damga vergisi nispeti binde 9,48'dir. İhale kararlarında ise damga vergisi binde 5,69 olarak uygulanır. Vergi, sözleşmenin imzalanmasını takip eden yasal süre içerisinde vergi dairesine beyan edilip ödenmelidir.
+
+
+TEMİNAT MEKTUBU VE 4734 SAYILI KAMU İHALE KANUNU:
+Kamu ihalelerinde yüklenicilerden iki temel teminat mektubu talep edilir:
+1. Geçici Teminat Mektubu: Teklif edilen bedelin %3'ünden az olmamak üzere ihale aşamasında sunulur.
+2. Kesin Teminat Mektubu: İhale üzerinde kalan istekliden sözleşme imzalanmadan önce teklif bedelinin %6'sı oranında alınır.
+Teminat mektuplarında sürenin tanımı, bankanın ilk talepte ödeme taahhüdü ve limit içi olması kritik şartlardır. İsmi geçen banka şubelerine hitaben yazılan teminat mektubu metinlerinde kanun maddesine uygunluk aranır.
+
+
+ŞANTİYE ATAŞMAN, RÖLÖVE VE RÖPORTAJ DEFTERİ STANDARTLARI:
+Şantiyede toprak altında kalan veya beton dökümü sonrası kapanan imalatların (demir donatı, boru tesisatı, temel kazısı vb.) tespiti için ataşman defteri tutulur. Ataşmanlar; krokiler, ölçü parametreleri ve şantiye şefi ile kontrol mühendisinin ıslak imzaları ile geçerlilik kazanır. Ataşmanı tutulmayan veya rölövesi çizilmeyen imalatların hakedişe girmesi yasal olarak mümkün değildir.
+
+
+ŞANTİYE İŞ SAĞLIĞI VE GÜVENLİĞİ (İSG) VE SAHA STANDARTLARI:
+Şantiye ortamında can güvenliği esastır. Temel İSG kuralları:
+- Yüksekte Çalışma: 2 metreden yüksek seviyelerde dikey/yatay yaşam hatları kurulmalı, tam vücut tipi emniyet kemeri çift lanyard ile bağlanmalıdır.
+- Kişisel Koruyucu Donanım (KKD): Baret (TS EN 397), çelik burunlu ve çelik tabanlı iş ayakkabısı (S3 sınıfı), yüksek görünürlüklü reflektörlü yelek şantiyeye giren herkes için zorunludur.
+- Kazı Emniyeti: 1.5 metreden derin kazı ve hendeklerde şev açısı verilmeli veya kaymayı önleyici iksa (şoklama/ahşap-çelik pano) sistemleri kullanılmalıdır. Kazı kenarına 1 metreden yakın malzeme istiflenemez.
+
+
+ŞANTİYE ŞEFİ GÖREV, YETKİ VE YASAL SORUMLULUKLARI:
+Şantiye şefi, yapım işinin mühendislik ve mimarlık esaslarına, ruhsata ve projesine uygun olarak yürütülmesinden işverene ve idareye karşı doğrudan sorumludur. Şantiye şefi, iş güvenliği önlemlerinin sahada uygulanmasını denetler, şantiye defterini (röportaj defteri) günlük olarak tutar ve imalat kalitesini kontrol eder. Şantiye şefinin sahada bulunmaması idari para cezası sebebidir.
+
+
+BETON DÖKÜMÜ, KALIP VE KÜRLEME STANDARTLARI:
+Beton mukavemeti (C25/30, C30/37 vb.) yapının ömrünü doğrudan belirler:
+- Döküm Öncesi: Kalıp yağlaması yapılmalı, paspayları (beton kılıfı) kontrol edilmeli ve donatı sıklığı röleve projesine uygun olmalıdır.
+- Sıcak Havadakı Döküm (30°C ve üzeri): Betonun şerbetini kaybetmemesi ve suyun hızlı buharlaşarak rötre çatlakları oluşturmaması için beton nemli tutulmalı, döküm sonrası en az 7 gün boyunca sabah ve akşam düzenli kürlenmelidir (sulama yapılmalıdır).
+- Soğuk Havadaki Döküm (+5°C ve altı): Beton priz suyunu kaybetmeden donmaması için priz hızlandırıcı ve antifriz katkılar kullanılmalı, kalıp yüzeyleri yalıtım örtüleri ile kapatılmalıdır.
